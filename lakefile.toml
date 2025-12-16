@@ -1,0 +1,7 @@
+name = "vanilla-proofs"
+version = "0.1.0"
+defaultTargets = ["VanillaProofs"]
+
+[[lean_lib]]
+name = "VanillaProofs"
+
